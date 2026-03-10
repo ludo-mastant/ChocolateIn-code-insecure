@@ -1,0 +1,14 @@
+{
+  "name": "ChocolateIn PHP Dev",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "bmewburn.vscode-intelephense-client",
+        "esbenp.prettier-vscode",
+        "xdebug.php-debug",
+        "SonarSource.sonarlint-vscode",
+        "ms-azuretools.vscode-docker"
+      ]
+    }
+  }
+}
